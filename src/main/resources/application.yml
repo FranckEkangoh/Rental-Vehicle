@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: rental-vehicle-api
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/vehicle_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    open-in-view: false
+
+  security:
+    user:
+      name: admin
+      password: admin123
+
+server:
+  port: 9090
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /api-docs
